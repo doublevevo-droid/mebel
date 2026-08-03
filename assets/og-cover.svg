@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaf1ff"/><stop offset="1" stop-color="#fff6df"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect x="80" y="72" width="72" height="72" rx="22" fill="#101828"/><text x="116" y="123" text-anchor="middle" font-family="Arial" font-size="42" font-weight="800" fill="#fff">M</text>
+  <text x="176" y="108" font-family="Arial" font-size="26" font-weight="800" fill="#101828">MEBEL SEARCH</text>
+  <text x="80" y="275" font-family="Arial" font-size="70" font-weight="800" fill="#101828">Быстрый поиск мебели</text>
+  <text x="80" y="350" font-family="Arial" font-size="34" fill="#667085">Опечатки, фильтры, сравнение и поиск на Ozon</text>
+  <rect x="80" y="420" width="860" height="92" rx="26" fill="#fff" stroke="#dfe4dc"/><circle cx="132" cy="466" r="16" fill="none" stroke="#246bfd" stroke-width="7"/><path d="m144 478 18 18" stroke="#246bfd" stroke-width="7" stroke-linecap="round"/><text x="188" y="478" font-family="Arial" font-size="28" fill="#667085">шкаф Норд, комод, 000123456…</text>
+</svg>

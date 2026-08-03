@@ -1,0 +1,15 @@
+{
+  "name": "MEBEL SEARCH — каталог мебели",
+  "short_name": "MEBEL SEARCH",
+  "description": "Умный поиск и фильтрация мебели",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f2",
+  "theme_color": "#111827",
+  "lang": "ru",
+  "categories": ["shopping", "productivity"],
+  "icons": [
+    {"src":"./assets/icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}

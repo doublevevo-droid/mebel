@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Быстрый каталог мебели: умный поиск с исправлением опечаток, фильтры по цене, типу и коллекции, сравнение и поиск на Ozon.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MEBEL SEARCH — каталог мебели">
+  <meta property="og:description" content="Найдите мебель по названию, артикулу, цене, типу и коллекции.">
+  <meta property="og:image" content="./assets/og-cover.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <title>MEBEL SEARCH — быстрый каталог мебели</title>
+  <link rel="canonical" id="canonicalLink" href="./">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=20260804-mobile-fix-2">
+  <script type="application/ld+json" id="websiteSchema">{"@context":"https://schema.org","@type":"WebSite","name":"MEBEL SEARCH","potentialAction":{"@type":"SearchAction","target":"?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+  <script src="./config.js" defer></script>
+  <script src="./image-map.js" defer></script>
+  <script src="./data.js" defer></script>
+  <script src="./analytics.js" defer></script>
+  <script src="./app.js?v=20260804-mobile-fix-2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Перейти к каталогу</a>
+
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78Z"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6ZM8 21h8"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16M7 12h10M10 19h4"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98M15.41 6.51 8.59 10.49"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 5-5m-5 5-5-5M5 21h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 4h5v5M10 14 20 4M20 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h6"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9 5 9-5-9-5-9 5Z"/><path d="m3 7 9 5v10l-9-5V7Zm18 0-9 5v10l9-5V7Z"/></symbol>
+  </svg>
+
+  <header class="topbar" id="topbar">
+    <div class="shell topbar__inner">
+      <a class="brand" href="./" aria-label="На главную">
+        <span class="brand__mark">M</span>
+        <span><b>MEBEL</b><em>SEARCH</em></span>
+      </a>
+
+      <div class="sticky-search" id="stickySearch" hidden>
+        <svg><use href="#i-search"/></svg>
+        <input id="stickySearchInput" type="search" autocomplete="off" placeholder="Название, артикул, коллекция…" aria-label="Быстрый поиск">
+        <button id="stickyClear" type="button" aria-label="Очистить"><svg><use href="#i-x"/></svg></button>
+      </div>
+
+      <nav class="top-actions" aria-label="Быстрые действия">
+        <button class="icon-button action-counter" id="favoritesToggle" type="button" title="Избранное">
+          <svg><use href="#i-heart"/></svg><span class="desktop-label">Избранное</span><b id="favoritesCount">0</b>
+        </button>
+        <button class="icon-button action-counter" id="compareToggle" type="button" title="Сравнение">
+          <svg><use href="#i-scale"/></svg><span class="desktop-label">Сравнить</span><b id="compareCount">0</b>
+        </button>
+        <button class="icon-button" id="themeToggle" type="button" title="Сменить тему" aria-label="Сменить тему">
+          <svg class="theme-icon theme-icon--moon"><use href="#i-moon"/></svg>
+          <svg class="theme-icon theme-icon--sun"><use href="#i-sun"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="shell hero__inner">
+        <div class="eyebrow">Каталог из прайс-листа · <span id="updatedLabel">обновляется</span></div>
+        <h1>Найдите нужную мебель без долгого просмотра каталога</h1>
+        <p>Поиск понимает опечатки, неверную раскладку, артикулы и синонимы. Фильтры работают без перезагрузки страницы.</p>
+
+        <div class="search-wrap" id="searchWrap">
+          <svg class="search-icon"><use href="#i-search"/></svg>
+          <input id="searchInput" type="search" autocomplete="off" spellcheck="false" placeholder="Например: шкап Норд, коммот, 000123456" aria-label="Поиск по каталогу" aria-controls="searchSuggestions" aria-expanded="false">
+          <kbd>Ctrl K</kbd>
+          <button id="voiceSearch" class="search-tool" type="button" title="Голосовой поиск" aria-label="Голосовой поиск"><svg><use href="#i-mic"/></svg></button>
+          <button id="clearSearch" class="search-tool is-hidden" type="button" title="Очистить поиск" aria-label="Очистить поиск"><svg><use href="#i-x"/></svg></button>
+          <div class="suggestions" id="searchSuggestions" role="listbox" hidden></div>
+        </div>
+
+        <div class="query-helper" id="queryHelper" hidden></div>
+        <div class="quick-types-shell" id="quickTypesShell">
+          <button class="quick-types-arrow quick-types-arrow--prev" id="quickTypesPrev" type="button" aria-label="Предыдущие категории"><svg><use href="#i-arrow-left"/></svg></button>
+          <div class="quick-types" id="quickTypes" aria-label="Категории мебели" tabindex="0"></div>
+          <button class="quick-types-arrow quick-types-arrow--next" id="quickTypesNext" type="button" aria-label="Следующие категории"><svg><use href="#i-arrow-right"/></svg></button>
+        </div>
+        <div class="hero-stats" aria-label="Статистика каталога">
+          <div><b id="heroProducts">—</b><span>позиций</span></div>
+          <div><b id="heroTypes">—</b><span>типов мебели</span></div>
+          <div><b id="heroMedian">—</b><span>медианная цена</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section shell" id="catalog">
+      <aside class="filters" id="filtersPanel" aria-label="Фильтры каталога">
+        <div class="filters__head">
+          <div><span class="overline">Настройка выдачи</span><h2>Фильтры</h2></div>
+          <button class="close-mobile" id="closeFilters" type="button" aria-label="Закрыть фильтры"><svg><use href="#i-x"/></svg></button>
+        </div>
+        <div class="mobile-filter-summary" id="mobileFilterSummary">Выберите параметры — результат появится после применения.</div>
+
+        <details class="filter-block" open>
+          <summary class="filter-title"><span>Стоимость</span><small id="priceFilterSummary">Весь диапазон</small></summary>
+          <div class="filter-content">
+            <div class="filter-row-head"><span>Диапазон, ₽</span><button class="text-button" id="resetPrice" type="button">Сбросить</button></div>
+            <div class="price-inputs">
+              <label><span>от</span><input id="minPriceInput" inputmode="numeric" aria-label="Минимальная цена"></label>
+              <label><span>до</span><input id="maxPriceInput" inputmode="numeric" aria-label="Максимальная цена"></label>
+            </div>
+            <div class="price-histogram" id="priceHistogram" aria-hidden="true"></div>
+            <div class="range-dual" id="rangeDual">
+              <div class="range-track"></div>
+              <input id="minPriceRange" type="range" aria-label="Минимальная цена ползунок">
+              <input id="maxPriceRange" type="range" aria-label="Максимальная цена ползунок">
+            </div>
+            <div class="price-presets" id="pricePresets"></div>
+          </div>
+        </details>
+
+        <details class="filter-block" open>
+          <summary class="filter-title"><span>Тип мебели</span><small id="typeFilterSummary">Все типы</small></summary>
+          <div class="filter-content">
+            <div class="filter-row-head"><span>Можно выбрать несколько</span><button class="text-button" id="clearTypes" type="button">Очистить</button></div>
+            <div class="type-filter" id="typeFilter"></div>
+          </div>
+        </details>
+
+        <details class="filter-block" open>
+          <summary class="filter-title"><span>Коллекция</span><small id="collectionFilterSummary">Все</small></summary>
+          <div class="filter-content">
+            <div class="collection-combobox" id="collectionCombobox">
+              <svg><use href="#i-search"/></svg>
+              <input id="collectionSearch" type="search" autocomplete="off" placeholder="Найти коллекцию" role="combobox" aria-controls="collectionOptions" aria-expanded="false">
+              <button id="clearCollection" type="button" aria-label="Очистить коллекцию" hidden><svg><use href="#i-x"/></svg></button>
+              <div class="collection-options" id="collectionOptions" role="listbox" hidden></div>
+            </div>
+          </div>
+        </details>
+
+        <details class="filter-block" open>
+          <summary class="filter-title"><span>Дополнительно</span><small id="extraFilterSummary">Без ограничений</small></summary>
+          <div class="filter-content filter-switches">
+            <label class="switch-row"><input type="checkbox" id="favoritesOnly"><span class="switch"></span><span>Только избранное</span></label>
+            <label class="switch-row"><input type="checkbox" id="withWeight"><span class="switch"></span><span>Только с указанным весом</span></label>
+          </div>
+        </details>
+
+        <button class="button button--ghost button--wide desktop-reset" id="resetAll" type="button">Сбросить все фильтры</button>
+        <div class="mobile-filter-actions">
+          <button class="button button--ghost" id="mobileResetAll" type="button">Сбросить</button>
+          <button class="button button--primary" id="applyFilters" type="button">Показать <span id="applyResultCount">0</span></button>
+        </div>
+      </aside>
+      <div class="filters-backdrop" id="filtersBackdrop"></div>
+
+      <div class="catalog-main">
+        <div class="catalog-toolbar" id="catalogToolbar">
+          <div class="catalog-heading">
+            <span class="overline">Результаты</span>
+            <h2><span id="resultCount">0</span> товаров</h2>
+          </div>
+          <div class="toolbar-actions">
+            <button class="button button--soft mobile-filter" id="openFilters" type="button"><svg><use href="#i-filter"/></svg>Фильтры <b id="activeFilterCount">0</b></button>
+            <label class="sort-select"><span>Сортировка</span><select id="sortSelect">
+              <option value="relevance">По релевантности</option>
+              <option value="priceAsc">Сначала дешевле</option>
+              <option value="priceDesc">Сначала дороже</option>
+              <option value="nameAsc">По названию</option>
+            </select></label>
+            <button class="icon-button toolbar-icon" id="shareSearch" type="button" title="Скопировать ссылку"><svg><use href="#i-share"/></svg></button>
+            <button class="icon-button toolbar-icon" id="exportCsv" type="button" title="Скачать результаты CSV"><svg><use href="#i-download"/></svg></button>
+            <div class="view-toggle" role="group" aria-label="Вид каталога">
+              <button id="gridView" class="is-active" type="button" aria-label="Плитка"><svg><use href="#i-grid"/></svg></button>
+              <button id="listView" type="button" aria-label="Список"><svg><use href="#i-list"/></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="active-filters" id="activeFilters" aria-label="Активные фильтры"></div>
+        <div class="result-note" id="resultNote" hidden></div>
+        <div class="search-status" id="searchStatus" aria-live="polite"></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <div class="empty-icon"><svg><use href="#i-search"/></svg></div>
+          <h3>Ничего не найдено</h3>
+          <p id="emptyText">Проверьте написание или расширьте диапазон цены.</p>
+          <div class="empty-actions"><button class="button button--primary" id="emptyReset" type="button">Сбросить фильтры</button><button class="button button--soft" id="emptyShowAll" type="button">Показать весь каталог</button></div>
+        </div>
+        <div class="load-more-wrap"><button class="button button--primary load-more" id="loadMore" type="button">Показать ещё</button></div>
+
+        <section class="recent-section" id="recentSection" hidden>
+          <div class="section-head"><div><span class="overline">История</span><h2>Недавно просмотренные</h2></div><button class="text-button" id="clearRecent" type="button">Очистить</button></div>
+          <div class="recent-row" id="recentRow"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <aside class="compare-bar" id="compareBar" aria-label="Панель сравнения" hidden>
+    <div class="shell compare-bar__inner">
+      <div><b>Сравнение</b><span id="compareSummary">Выберите до 4 товаров</span></div>
+      <div class="compare-mini" id="compareMini"></div>
+      <button class="button button--soft" id="clearCompare" type="button">Очистить</button>
+      <button class="button button--primary" id="openCompare" type="button">Сравнить</button>
+    </div>
+  </aside>
+
+  <dialog class="product-dialog" id="productDialog">
+    <form method="dialog" class="dialog-close-form"><button class="icon-button" aria-label="Закрыть"><svg><use href="#i-x"/></svg></button></form>
+    <button class="dialog-nav dialog-nav--prev" id="productPrev" type="button" aria-label="Предыдущий товар"><svg><use href="#i-arrow-left"/></svg></button>
+    <button class="dialog-nav dialog-nav--next" id="productNext" type="button" aria-label="Следующий товар"><svg><use href="#i-arrow-right"/></svg></button>
+    <div class="product-dialog__body" id="productDialogBody"></div>
+  </dialog>
+
+  <dialog class="compare-dialog" id="compareDialog">
+    <form method="dialog" class="dialog-head"><div><span class="overline">До четырёх позиций</span><h2>Сравнение товаров</h2><p>Различающиеся значения подсвечены.</p></div><button class="icon-button" aria-label="Закрыть"><svg><use href="#i-x"/></svg></button></form>
+    <div class="compare-table-wrap" id="compareTable"></div>
+  </dialog>
+
+  <div class="update-banner" id="updateBanner" hidden>
+    <span>Доступна новая версия каталога.</span>
+    <button class="button button--primary" id="reloadApp" type="button">Обновить</button>
+  </div>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Наверх">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer>
+    <div class="shell footer-inner">
+      <div><b>MEBEL SEARCH</b><p>Статический каталог для GitHub Pages. Данные об актуальности цены указаны в карточке товара.</p></div>
+      <p>«Найти на Ozon» открывает поиск по очищенному названию. Наличие и цена на маркетплейсе могут отличаться.</p>
+    </div>
+  </footer>
+</body>
+</html>
